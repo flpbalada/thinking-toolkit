@@ -1,0 +1,9 @@
+{
+  "name": "project-orchestrator",
+  "version": "1.0.0",
+  "description": "Strategic project manager agent that orchestrates thinking frameworks for complex problem-solving",
+  "author": {
+    "name": "Filip Balada"
+  },
+  "agents": ["./agents/"]
+}

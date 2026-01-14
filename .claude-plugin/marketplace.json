@@ -401,6 +401,24 @@
         "leadership",
         "best-practices"
       ]
+    },
+    {
+      "name": "project-orchestrator",
+      "source": "./plugins/project-orchestrator",
+      "description": "Strategic project manager agent that orchestrates thinking frameworks — guides you through Who/What/Why discovery and recommends the right methodology for complex problems",
+      "version": "1.0.0",
+      "author": {
+        "name": "Filip Balada"
+      },
+      "category": "orchestration",
+      "keywords": [
+        "orchestrator",
+        "project-manager",
+        "agent",
+        "planning",
+        "frameworks",
+        "discovery"
+      ]
     }
   ]
 }
